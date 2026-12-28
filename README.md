@@ -6,6 +6,14 @@ Sonar GitLab Plugin
 Inspired by https://github.com/SonarCommunity/sonar-github
 
 # Current version
+## Version 2026.12
+** Only SonarQube 26.12+ **
+
+* bumped plugin api version to 14.2.0.5584
+* bumped plugin api impl version to 26.12.0.136340
+* bumped jackson to 2.23.1
+* bumped mockito-core to 5.25.0
+
 ## Version 2026.11
 ** Only SonarQube 26.11+ **
 
